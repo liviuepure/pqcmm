@@ -2447,8 +2447,8 @@ levels:
                     label: Features that fail or degrade in zero-legacy mode
                     type: textarea
                     rows: 3
-                    required: false
-                    hint: Name, scope, and risk-assess each exception. Leave empty when fully functional.
+                    required: true
+                    hint: Name, scope, and risk-assess each failed or degraded feature, or cite its existing assessment. Enter "none" when fully functional.
                 evidence:
                   label: Supporting evidence for functional operation
                   description: Attach additional evidence here if needed. Evidence already cited for this criterion can be reused.
@@ -2461,7 +2461,9 @@ levels:
 
             - id: 4.3.3
               question: Does the product still use a quantum-vulnerable algorithm for the security it claims?
-              guidance: Record each one, for example in boot, update signing, a hardware-enforced algorithm or an external service.
+              guidance: |-
+                Cite the Level 3 inventory once. Identify each active quantum-vulnerable use that provides a claimed security property, including required external dependencies. If an active use falls outside that boundary, identify it separately and explain why. Reuse existing inventory entries for components present but unused.
+                Assess symmetric and hash algorithms against the applicable strength requirements. For a hybrid mechanism, assess whether the claimed protection survives compromise of its classical component.
               # Answer form shown by the assessment tool.
               response:
                 fields:
@@ -2485,7 +2487,7 @@ levels:
                     required: true
                     options:
                       - value: nothing-to-mitigate
-                        label: Nothing recorded under 4.3.3
+                        label: No quantum-vulnerable use remains within the assessed security boundary
                       - value: all-mitigated
                         label: Each one is mitigated
                       - value: not-all-mitigated
@@ -2494,8 +2496,8 @@ levels:
                     label: Mitigating controls
                     type: textarea
                     rows: 3
-                    required: false
-                    hint: One row each with the algorithm it covers, the control, and where its key comes from.
+                    required: true
+                    hint: For each mitigated use, identify the independent control and its key source, or cite the existing evidence that identifies both. Enter "none" only when there are no controls to report.
 
         - id: "4.4"
           name: Symmetric and Hash Strengths for Long-Lived Data
