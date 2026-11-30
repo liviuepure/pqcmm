@@ -53,7 +53,7 @@ Preserve longer rationale under a collapsed “Background” section where usefu
 
 ### Shared draft and contribution PRs
 
-The [PQCMM 1.1.0 draft](https://github.com/pkic/pqcmm/pull/37) uses `agent/pqcmm-1.1.0-draft`. The [feedback index](https://github.com/pkic/pqcmm/issues/26) records decisions and implementation links. Target this branch for 1.1.0 model contributions; confirm the current branch and registry before using these links for a later release. Tooling and contribution-process changes can target main independently. Main retains released model content until release preparation is approved.
+PQCMM 1.1.0 was prepared on `agent/pqcmm-1.1.0-draft` ([PR #37](https://github.com/pkic/pqcmm/pull/37)) and is released. The [feedback index](https://github.com/pkic/pqcmm/issues/26) records decisions and implementation links. A later release gets its own registered draft branch; confirm the current branch and registry before contributing to it. Tooling and contribution-process changes can target main independently. Main retains released model content until release preparation is approved.
 
 Prefer one decision per PR, grouping changes only when they must be reviewed together. Link the issue in the PR and the PR in the issue. Record whether a change is merely proposed in the shared draft or has been reviewed and accepted. Contributions do not bump versions or edit released snapshots.
 
