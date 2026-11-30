@@ -36,7 +36,7 @@
 # change is published as a new version; see README.md. Every field is
 # described in schemas/pqcmm-model.schema.json.
 
-schemaVersion: 1.1.0
+schemaVersion: 1.2.0
 
 # ============================================================================
 # Model

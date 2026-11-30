@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://pkic.org/assessment-profile.schema-1.1.0.json",
+  "$id": "https://pkic.org/assessment-profile.schema-1.2.0.json",
   "title": "Assessment runtime profile",
   "type": "object",
   "additionalProperties": false,
@@ -13,7 +13,7 @@
     "futureServices"
   ],
   "properties": {
-    "schemaVersion": { "const": "1.1.0" },
+    "schemaVersion": { "const": "1.2.0" },
     "profile": {
       "type": "object",
       "additionalProperties": false,
