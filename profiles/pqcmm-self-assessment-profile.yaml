@@ -8,7 +8,7 @@
 #
 # Every field is described in schemas/assessment-profile.schema.json.
 
-schemaVersion: 1.1.0
+schemaVersion: 1.2.0
 
 # ============================================================================
 # Profile
@@ -16,7 +16,7 @@ schemaVersion: 1.1.0
 # Which model and model version this profile assesses.
 profile:
   id: pqcmm-self-assessment
-  version: 1.1.0
+  version: 1.2.0
   family: maturity
   model:
     id: pqcmm

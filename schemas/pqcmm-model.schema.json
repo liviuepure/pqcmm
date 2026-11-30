@@ -1,13 +1,13 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://pkic.org/wg/pqc/pqcmm/data/pqcmm-model.schema-1.1.0.json",
+  "$id": "https://pkic.org/wg/pqc/pqcmm/data/pqcmm-model.schema-1.2.0.json",
   "title": "PQC Maturity Model",
   "description": "Schema for a versioned, machine-readable PQCMM model definition.",
   "type": "object",
   "additionalProperties": false,
   "required": ["schemaVersion", "model", "scoring", "levels"],
   "properties": {
-    "schemaVersion": { "const": "1.1.0" },
+    "schemaVersion": { "const": "1.2.0" },
     "model": {
       "type": "object",
       "additionalProperties": false,
