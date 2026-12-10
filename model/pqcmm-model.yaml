@@ -352,7 +352,7 @@ levels:
             - id: 0.2.8
               question: Is the PQC migration of this product blocked by a dependency on another product, component, service, certificate authority or trust anchor, or standard?
               expectedInput: Yes, no, or unknown; for yes, each material dependency with what is needed, whether its availability is confirmed, and any mitigation.
-              purpose: Shows which suppliers are blocked by something outside their control, so the buyer can track the actual constraint rather than only the target date in 0.2.1, and can see shared upstream risk across a supply chain, such as one library or one certificate authority blocking several suppliers. Trust decided outside the supplier counts as a dependency, for example a certificate authority, root program or platform trust store that changes the algorithms it accepts. These are supplier-stated planning inputs; they do not change any criterion or level.
+              purpose: Shows which suppliers are blocked by something outside their control, so the buyer can track the actual constraint rather than only the target date in 0.2.1, and can see shared upstream risk across a supply chain, such as one library or one certificate authority blocking several suppliers. Trust decided outside the supplier counts as a dependency, for example a certificate authority, root program or platform trust store that changes the algorithms it accepts. So does randomness the product does not control. If the entropy source or random bit generator it relies on is weak or loses its validation, the product cannot fix it by configuration. These are supplier-stated planning inputs; they do not change any criterion or level.
               # Answer form shown by the assessment tool.
               response:
                 fields:
@@ -382,6 +382,8 @@ levels:
                         label: Third-party product or service
                       - value: certificate-authority
                         label: Certificate authority, root program or trust anchor
+                      - value: random-bit-generation
+                        label: Random bit generation or entropy source, such as an operating system or FIPS provider, a virtual machine or container platform, an HSM or a cloud KMS
                       - value: standard
                         label: Standard or specification not yet final
                   - key: dependencies
