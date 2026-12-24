@@ -348,6 +348,27 @@ levels:
                     rows: 2
                     required: false
                     hint: For example, a platform upgrade, new client software, or new trust anchors on relying parties.
+                  - key: inServiceChange
+                    label: Can the change be applied in service, and rolled back?
+                    type: select
+                    required: false
+                    hint: Helps buyers plan a change window.
+                    options:
+                      - value: in-service-rollback
+                        label: In service, with rollback
+                      - value: in-service-no-rollback
+                        label: In service, without rollback
+                      - value: downtime-rollback
+                        label: Needs downtime, with rollback
+                      - value: downtime-no-rollback
+                        label: Needs downtime, without rollback
+                      - value: not-yet-determined
+                        label: Not yet determined
+                  - key: statedOn
+                    label: Date of this statement
+                    type: date
+                    required: false
+                    hint: Estimates change over time; record when this one was made.
 
             - id: 0.2.8
               question: Is the PQC migration of this product blocked by a dependency on another product, component, service, certificate authority or trust anchor, or standard?
@@ -402,7 +423,7 @@ levels:
                     label: How the product can change its certificate authority, trust anchor or signing hierarchy
                     type: select
                     required: false
-                    hint: Complete when a certificate authority or trust anchor is a dependency, and note in the field above what relying parties must change to follow.
+                    hint: Complete when a certificate authority or trust anchor is a dependency, and note in the dependencies field what relying parties must change to follow.
                     options:
                       - value: configuration
                         label: By configuration
@@ -412,6 +433,39 @@ levels:
                         label: Only by hardware replacement
                       - value: unknown
                         label: Unknown
+                  - key: trustAnchorControl
+                    label: Who controls that certificate authority or trust anchor
+                    type: select
+                    required: false
+                    hint: Complete when a certificate authority or trust anchor is a dependency.
+                    options:
+                      - value: supplier
+                        label: The supplier
+                      - value: customer
+                        label: The customer
+                      - value: third-party
+                        label: A third party, such as a browser or platform root program
+                      - value: unknown
+                        label: Unknown
+                  - key: relyingPartyTiming
+                    label: Must relying parties change at the same time?
+                    type: select
+                    required: false
+                    hint: Complete when a certificate authority or trust anchor is a dependency.
+                    options:
+                      - value: same-time
+                        label: Yes, at the same time
+                      - value: can-follow
+                        label: No, they can follow later
+                      - value: not-applicable
+                        label: Not applicable
+                      - value: unknown
+                        label: Unknown
+                  - key: statedOn
+                    label: Date of this statement
+                    type: date
+                    required: false
+                    hint: Availability estimates change over time; record when this one was made.
 
     # Evidence checklist. A request list for assessors and a reference for vendors.
     evidenceChecklist:
