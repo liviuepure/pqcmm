@@ -412,7 +412,7 @@ levels:
                     type: textarea
                     rows: 4
                     required: false
-                    hint: For each, what is needed, which product milestone it affects, and whether its availability is confirmed, supplier-estimated or unknown.
+                    hint: For each, what is needed, which product milestone it affects, whether its availability is confirmed, supplier-estimated or unknown, and whether the needed version must also be certified or validated, for example under FIPS 140-3 or Common Criteria. In regulated deployments the blocker is often the certified HSM firmware rather than the algorithm.
                   - key: mitigation
                     label: Impact of a delay, and any alternative or mitigation
                     type: textarea
